@@ -9,17 +9,31 @@
     /* gap: 130px; */
     justify-content: space-between;
     align-items: center;
-    position: sticky;
+    position: fixed !important;
     top: 0;
+    width: 100%;
+    z-index: 0;
     background-color: white;
+}
+#menu{
+    display: none;
+}
+#brightness{
+    font-size: 25px;
+    align-items: center;
+    /* align-items: center; */
+}
+#search{
+    display: none;
 }
 .nav-buttons{
     align-items: center;
     justify-content: space-between;
-    margin-right: 70px;
+    margin-right: 50px;
 }
 .nav-buttons select{
     border: none;
+    margin-left: 10px;
     background-color: white;
 }
 .nav-buttons button{
@@ -78,9 +92,10 @@ ul li{
     background-color: #1a73e8;
 }
 .div1 p{
+    align-items: center;
     font-size: 16px;
     color: white;
-    padding: 30px 24px;
+    padding: 80px 0px 20px 24px;
 }
 .div2{
     background-color: #e8f0fe;
@@ -157,9 +172,11 @@ ul li{
     
 }
 .card-holder p{
-    font-size: 14px;
+    font-size: 17px;
     color: #202124;
     margin-top: 30px;
+    width: 90%;
+    margin-left: 24px;
     /* max-width: 300px; */
     
     
@@ -232,6 +249,18 @@ ul li{
 .div4 .btn2:hover{
     border: none;
     background-color: #f5f6f7;
+}
+#gallery{
+    width: 40px;
+    margin-top: 50px;
+}
+#calendar{
+    width: 40px;
+    margin-top: 50px;
+}
+#clock{
+    width: 40px;
+    margin-top: 50px;
 }
 .card-holder2{
     display: flex;
@@ -316,10 +345,11 @@ ul li{
     text-decoration: underline;
 }
 .card-holder3 p{
+    font-size: 17px;
     color: #202124;
-    font-size: 16px;
-    font-weight: 400;
     margin-top: 30px;
+    width: 90%;
+    margin-left: 24px;
 }
 .card-holder3 .btn1{
     margin-top: 50px;
@@ -545,6 +575,10 @@ footer p{
     display: flex;
     gap: 42px;
 }
+#footer h3{
+    color: black;
+    font-weight: 600;
+}
 footer a{
     text-decoration: none;
     color: #2e2e44;
@@ -581,17 +615,16 @@ footer li{
     display: flex;
     /* gap: 130px; */
     /* justify-content: space-between; */
-    align-items: center;
+    /* align-items: center; */
     position: sticky;
     top: 0;
     background-color: white;
-    width: 279px;
 }
 .nav-buttons{
     /* justify-content: space-between; */
-    /* margin-right: 70px; */
-    text-align: center;
-    width: 279px;
+    margin-right: 15px;
+    /* text-align: center; */
+    
 }
 .nav-buttons select{
     display: none;
@@ -600,10 +633,11 @@ footer li{
     font-size: 10px;
     background-color: white;
     border: 0;
-    /* margin-left: 0px; */
+    /* align-items: center; */
+    margin-left: 20px;
     /* height: 40px;
     width: 100px; */
-    width: 100%;
+    /* width: 100%; */
    /* margin-right: 40px; */
 }
 .nav-buttons button:hover{
@@ -616,8 +650,21 @@ footer li{
     display: none;
 }
 .navbar img{
-    width: 80px;
+    width: 100px;
     margin:0px 15px;
+}
+#menu{
+    margin-left: 15px;
+    margin-bottom: 3px;
+    display: inline-block;
+    font-size: 20px;
+}
+#brightness{
+    font-size: 20px;
+}
+#search{
+    font-size: 20px;
+    margin-right: 10px;
 }
 ul{
     display: flex;
@@ -636,23 +683,22 @@ ul li{
 
 .div1{
     background-color: #1a73e8;
-    width: 279px;
+    
 }
 .div1 p{
-    font-size: 10px;
+    font-size: 12px;
     color: white;
-    padding: 17px 15px;
+    padding: 50px 0px 20px 24px;
     width: 100%;
 }
 .div2{
     background-color: #e8f0fe;
-    width: 279px;
 }
 .div2 p{
     color: #303F9F;
     padding: 15px 15px;
     /* margin: 0 24px; */
-    font-size: 9px;
+    font-size: 15px;
     width: 100%;
 }
 .div2 a{
@@ -665,16 +711,15 @@ ul li{
     justify-content: space-between;
     margin-top: 30px;
     gap: 0px;
-    width: 270px;
 }
 .div3 h1{
-    font-size: 44px;
+    font-size: 60px;
     margin: 30px 15px;
     /* width: 600px; */
     width: 100%;
 }
 .div3 p{
-    font-size: 14px;
+    font-size: 23px;
     color: #202124;
     margin: 20px 15px;
     width: 95%;
@@ -690,7 +735,6 @@ ul li{
 
 .section-1{
     padding: 15px;
-    width: 300px;
     padding-right: 15px;
 }
 .card-holder{
@@ -698,7 +742,7 @@ ul li{
     display: flex;
     margin-top: 0px;
     gap: 23px;
-    width: 250px;
+    /* width: 250px; */
     text-align: center;  
 }
 .card-holder a{
@@ -727,21 +771,21 @@ ul li{
     border-radius: 20px;
     /* width: 390px; */
     width: 100%;
-    height: 500px;
+    height: 550px;
 }
 .card-holder .card-two{
     background-color: #f5f6f7;
     /* justify-content: center; */
     border-radius: 20px;
     width: 100%;
-    height: 500px;
+    height: 550px;
 }
 .card-holder .card-three{
     background-color: #f5f6f7;
     /* justify-content: center; */
     border-radius: 20px;
     width: 100%;
-    height: 540px;
+    height: 550px;
 }
 .card-holder .btn1{
     margin-top: 50px;
@@ -760,19 +804,21 @@ ul li{
 
 .section2{
     background-color: #f5f6f7;
-    /* height: 740px; */
-    height: 100%;
-    width: 279px;
+    height: 600px;
+    
+}
+.section3{
+    background-color: red;
 }
 .div4{
-    margin-top: 0px;
+    margin-top: 10px;
     display: flex;
     flex-direction: column;
     gap: 0px;
 }
 .div4 h2{
     padding: 27px 15px;
-    font-size: 40px;
+    font-size: 52px;
     font-weight: 700;
     width: 100%;
 }
@@ -780,7 +826,7 @@ ul li{
     color: #202124;
     padding: 0px 15px;
     width: 100%;
-    font-size: 12px;
+    font-size: 18px;
 }
 .div4 a{
     margin-left: 15px;
@@ -804,7 +850,7 @@ ul li{
     display: flex;
     margin-top: 30px;
     gap: 23px;
-    width: 250px;
+    /* width: 250px; */
     text-align: center;  
     
 }
@@ -813,8 +859,8 @@ ul li{
     /* justify-content: center; */
     border-radius: 20px;
     margin-top: 25px;
-    width: 97%;
-    height: 300px;
+    width: 90%;
+    height: 350px;
     margin-left: 15px;
 }
 #card-two{
@@ -822,22 +868,21 @@ ul li{
     /* justify-content: center; */
     border-radius: 30px;
     margin-left: 15px;
-    width: 97%;
-    height: 300px;
+    width: 90%;
+    height: 350px;
 }
 #card-three{
     background-color: white;
     /* justify-content: center; */
     border-radius: 30px;
     margin-left: 15px;
-    width: 97%;
-    height: 300px;
+    width: 90%;
+    height: 350px;
 }
 
 .section3{
     background-color: white;
     margin-top: 15px;
-    width: 279px;
 }
 
 .card-holder3{
@@ -862,7 +907,7 @@ ul li{
     border-radius: 20px;
     /* width: 390px; */
     width: 100%;
-    height: 530px;
+    /* height: 530px; */
     text-align: center;
     background-color: #f5f6f7;   
 }
@@ -870,7 +915,7 @@ ul li{
     border-radius: 20px;
     /* width: 390px; */
     width: 100%;
-    height: 530px;
+    /* height: 530px; */
     text-align: center;
     background-color: #f5f6f7;   
 }
@@ -878,7 +923,7 @@ ul li{
     border-radius: 20px;
     /* width: 390px; */
     width: 100%;
-    height: 530px;
+    /* height: 530px; */
     text-align: center;
     background-color: #f5f6f7;   
 }
@@ -920,17 +965,16 @@ ul li{
     display: flex;
     flex-direction: column-reverse;
     height: 445px;
-    width: 279px;
 }
 .div5 h2{
     padding: 0px 15px;
-    font-size: 25px;
+    font-size: 30px;
     font-weight: 500;
     width: 100%;
     color: #202124;
 }
 .div5 p{
-    font-size: 12px;
+    font-size: 15px;
     width: 100%;
     padding: 15px 15px;
 }
@@ -956,9 +1000,9 @@ ul li{
     color: white;
 }
 .div5 img{
-    text-align: center;
-    width: 290px;
-    height: 170px;  
+    margin-left: 35px;
+    width: 320px;
+    height: 190px;  
 }
 .div6{
     display: flex;
@@ -966,7 +1010,6 @@ ul li{
     padding: 20px 15px;
     /* justify-content: space-between; */
     gap: 10px;
-    width: 279px;
 }
 .div6 h2{
     font-size: 25px;
@@ -1003,7 +1046,7 @@ ul li{
 }
 .div6 a{
     text-decoration: none;
-    font-size: 15px;
+    font-size: 20px;
     font-weight: 400;
     color: #202124;
 }
@@ -1012,76 +1055,109 @@ ul li{
 }
 .div6 p{
     margin-top: 20px;
-    font-size: 12px;
+    font-size: 16px;
+    width: 52%;
     font-weight: 400;
     margin-bottom: 20px;
 }
-#baseline{
-    width: 270px;
-}
 #baseline a{
-    font-size: 15px;
+    font-size: 20px;
     font-weight: 100;
     color: #1A73E8;
 }
 #baseline p{
-    font-size: 16px;
+    font-size: 20px;
+    width: 55%;
 }
 #march{
-    width: 270px;
+
 }
 #february{
-    width: 279px;
+    
 }
 .div7{
-    width: 279px;
     background-color: #f5f6f7;
 }
-#css{
-    width: 100%;
+#css p{
+    font-size: 20px;
 }
 #css button{
     width: 150px;
     height: 45px;
+    margin-bottom: 10px;
 }
 #css button:hover{
     background-color: #f5f6f7;
 }
 #adapting{
+    width: 100%;   
+}
+#adapting p{
     width: 100%;
 }
 #new{
     width: 100%;
 }
+#new p{
+    width: 100%;
+}
 #core{
     width: 100%;
+}
+#core p{
+    width: 100%;
+    font-size: 20px;
 }
 #cwv{
     width: 100%;
 }
+#cwv p{
+    width: 100%;
+}
 #inp{
-    width: 850px;
+    width: 100%;
+}
+#inp p {
+    width: 100%;
 }
 .div9{
     background-color: #f5f6f7;
 }
 #progressive{
-    width: 690px;
+    width: 100%;
+}
+#progressive p{
+    width: 100%;
 }
 #progressive button:hover{
     background-color: #f5f6f7;
 }
 #pwa{
-    width: 690px;
+    margin-top: 10px;
+    width: 100%;
+}
+#pwa p{
+    width: 100%;
 }
 #transform{
-    width: 690px;
+    width: 100%;
+}
+#transform p{
+    width: 100%;
 }
 #accessible{
-    width: 690px;
+    width: 100%;
+}
+#accessible p{
+    width: 100%;
+    font-size: 21px;
 }
 #accessibility{
-    width: 690px;
+    margin-top: 10px;
+    width: 100%;
+}
+#accessibility p{
+    width: 100%;
 }
 #test{
     width: 690px;
@@ -1098,6 +1174,64 @@ ul li{
 }
 #sign{
     width: 690px;
+}
+
+
+footer{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+footer img{
+    width: 200px;
+    padding: 20px 24px;
+}
+footer p{
+    padding: 0 15px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #5F6368;
+    width: 100%;
+}
+#footer{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-left: 15px;
+}
+#footer h3{
+    color: black;
+    font-weight: 600;
+}
+footer a{
+    text-decoration: none;
+    color: #2e2e44;
+    font-size: 14px;
+    font-weight: 400;
+    
+}
+footer a:hover{
+    text-decoration: underline;
+    color: #1A73E8;
+}
+footer h3{
+    padding-top: 30px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #202124;
+}
+footer li{
+    list-style: none;
+    margin-top: 20px;
+}
+#contribute{
+    max-width: 900px;
+}
+#content{
+    max-width: 900px;
+}
+#follow{
+    max-width: 900px;
 }
 
 }
